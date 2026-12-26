@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nombre">Vaivén</string>
+    <string name="servidor" translatable="false">vaiven-topaz.vercel.app</string>
+    <string name="pagina" translatable="false">https://vaiven-topaz.vercel.app/</string>
+    <string name="enlace_con_la_pagina" translatable="false">[{ \"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": { \"namespace\": \"web\", \"site\": \"https://vaiven-topaz.vercel.app\" } }]</string>
+</resources>

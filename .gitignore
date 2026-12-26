@@ -1,0 +1,17 @@
+# Resultado de Gradle
+.gradle/
+build/
+local.properties
+
+# Firma: nunca se sube
+*.jks
+*.keystore
+*.p12
+firma.properties
+
+# Sistema y editores
+.idea/
+*.iml
+Thumbs.db
+desktop.ini
+.DS_Store
